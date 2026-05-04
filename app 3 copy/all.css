@@ -1,0 +1,382 @@
+.index {
+  margin: 10;
+  padding: 20;
+  overflow: hidden;
+  height: 100%;
+/*   background-color: #CCDDFF; */
+  font-family: "Pacifico", cursive;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.index.p {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: justify;
+}
+
+.myvideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: -100;
+  -webkit-filter: grayscale(20%);
+}
+
+#userstory {
+  font-size: large;
+}
+
+#headline_index {
+  font-family: "Permanent Marker", sans-serif;
+  color: #ffffff;
+}
+
+#introduction_index {
+  font-family: "Pacifico", cursive;
+  margin: 20px; /* Adjust the margin size as needed */
+  max-width: 50%;
+}
+
+.first {
+  margin: 0;
+  overflow: hidden;
+  height: 100%;
+  /*background-color: #FFEE99;
+    /*   background-image: url('https://cdn.glitch.global/684f6b28-5fa1-4a06-a0f3-7f88de900446/thumbnails%2FHTC_Heritage%20Library_White%20FlowersElement%201.png?1709246290154.png'), url('path/to/your/image2.png'); */
+  /*background-position: top left, bottom right;
+    /* background-repeat: no-repeat;*/
+}
+
+#falling-words {
+  position: relative;
+  height: 100%;
+  font-family: "Pacifico", cursive;
+  font-size: large;
+}
+
+.word {
+  position: absolute;
+  animation: fall 20s linear infinite;
+  cursor: pointer;
+  /*border: 2px solid #000; !* Add border: solid, 2 pixels, black *!*/
+  padding: 10px; /* Add some space inside the box around the text */
+  margin: 10px 0; /* Add some space outside the box */
+  background-color: moccasin; /* Light grey background */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Optional: Add a subtle shadow */
+}
+
+#title {
+  font-family: "Permanent Marker", sans-serif;
+  text-align: center;
+  left: 50%;
+  position: absolute;
+  transform: translateX(-50%);
+}
+
+@keyframes fall {
+  0% {
+    top: -50px;
+  }
+  100% {
+    top: 100%;
+  }
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* 根据需要调整高度 */
+}
+
+.positioned-image {
+  position: absolute;
+  width: 100px; /* 根据实际需要调整 */
+  height: auto; /* 保持图片比例 */
+}
+
+.positioned-image:nth-of-type(1) {
+  top: 10%;
+  left: 10%;
+}
+
+.positioned-image:nth-of-type(2) {
+  top: 20%;
+  left: 30%;
+}
+
+.second {
+  /*
+    background-color: mediumpurple;
+	*/
+  /*     background-image: url("https://cdn.glitch.global/684f6b28-5fa1-4a06-a0f3-7f88de900446/big.gif?v=1709252583596"); */
+  background-repeat: no-repeat;
+  background-position: center;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.second.div {
+  display: block;
+}
+
+#uploadContainer {
+  position: fixed;
+  width: 100%;
+  bottom: 60px;
+  background-color: #f0f0f0;
+  text-align: center;
+  padding: 10px 0;
+}
+
+#imageMessage {
+  position: absolute;
+  bottom: 120px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  font-family: "Pacifico", cursive;
+}
+
+.link-container {
+  position: absolute;
+  bottom: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  font-family: "Pacifico", cursive;
+}
+
+#selected-word {
+  position: absolute;
+  top: 70px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  font-family: Pacifico, cursive;
+  font-size: 30px;
+  padding: 10px; /* Add some space inside the box around the text */
+  margin: 10px 0; /* Add some space outside the box */
+  background-color: lightgreen; /* Light grey background */
+}
+
+.a {
+  font-family: Pacifico, cursive;
+  display: inline-block; /* Makes sure each link is on its own line */
+  margin: 10px 5px; /* Adds some space around the links */
+  padding: 8px;
+  background-color: lightblue;
+  color: #000;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.ap {
+  font-family: Pacifico, cursive;
+  display: inline-block; /* Makes sure each link is on its own line */
+  margin: 10px 5px; /* Adds some space around the links */
+  padding: 8px;
+  background-color: lightblue;
+  color: #000;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.third {
+  margin: 10;
+  padding: 20;
+  overflow: hidden;
+  height: 100%;
+  background-color: #ccff99;
+  font-family: "Pacifico", cursive;
+  color: #00008b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  z-index: 999;
+}
+
+.third.p {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: justify;
+}
+
+#imageContainer {
+  z-index: 99;
+}
+
+#imageContainer img {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform: translate(-50%, 50%);
+  /* Initial size, will be overwritten by JavaScript */
+  width: 150px;
+  height: auto;
+}
+
+#thirdPageNote {
+  color: white;
+  font-size: 30px;
+  position: absolute;
+  top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.fourth {
+  margin: 10;
+  padding: 20;
+  overflow: hidden;
+  height: 100%;
+  font-family: "Pacifico", cursive;
+  color: #00008b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.fourth.p {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: justify;
+}
+
+#headline {
+  font-family: "Permanent Marker", sans-serif;
+  color: #003377;
+}
+
+#timeExpression {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: black;
+}
+
+/* General body styling */
+.fifth {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  line-height: 1.6;
+  background-color: orange;
+}
+
+.five {
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  color: white;
+}
+
+/* Adds space around the div elements */
+#selected-word5,
+#imageContainer5,
+#time5 {
+  width: 50%;
+  margin: 10px auto; /* Centers the form horizontally */
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  margin-bottom: 10px; /* Adds bottom margin for separation */
+  padding: 10px;
+  background-color: lightpink;
+  border-radius: 5px;
+  font-family: Pacifico, cursive;
+}
+
+/* Styles the form for a neat appearance */
+/* Centering the form and making its width 50% of the parent container */
+form {
+  width: 50%;
+  margin: 10px auto; /* Centers the form horizontally */
+  background-color: pink;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Optional: Adds a subtle shadow for depth */
+  font-family: Pacifico, cursive;
+}
+
+form label,
+form input[type="text"],
+form input[type="submit"] {
+  display: block;
+  margin: 10px 0;
+  width: 100%; /* Ensures form elements take the full width of the form */
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+form input[type="text"] {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+form input[type="submit"] {
+  background-color: #ffe0ec;
+  color: black;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: Pacifico, cursive;
+}
+
+form input[type="submit"]:hover {
+  background-color: deeppink;
+  color: white;
+}
+
+.img {
+  width: 100px;
+  height: auto;
+}
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.sixth {
+  font-family: Pacifico, cursive;
+  margin: 20px;
+  line-height: 1.6;
+  background-color: orange;
+}
+
+.six {
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#homesix{
+  position: absolute;
+  bottom: 250px;
+  left: 50%;
+  transform: translateX(-50%);
+}
